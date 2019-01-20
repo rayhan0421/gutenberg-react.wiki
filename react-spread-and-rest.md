@@ -34,10 +34,11 @@ Now you can use a new feature of JSX called spread attributes:
 
 The properties of the object that you pass in are copied onto the component's props.
 You can use this multiple times or combine it with other attributes. The specification order is important. Later attributes override previous ones.
-         ` var props = { foo: 'default' };
-          var component = <Component {...props} foo={'override'} />;
-          console.log(component.props.foo); // 'override'
-         `
+        
+             ` var props = { foo: 'default' };
+             var component = <Component {...props} foo={'override'} />;
+            console.log(component.props.foo); // 'override'
+            `
 
 
 ***
